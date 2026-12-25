@@ -1,0 +1,7 @@
+MANIFEST.txt
+README.md
+SOURCES.md
+data/coverage.csv
+data/hospitalizations.csv
+report.py
+test_snapshot.py
